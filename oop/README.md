@@ -7,7 +7,7 @@ Work through them in order:
 |---|-------|------------------|--------|
 | 1 | [Building blocks](buildingblocks/README.md): class & object, constructors, access modifiers, interface, abstract class | `buildingblocks` | ✅ done |
 | 2 | [Four pillars](pillars/README.md): encapsulation, abstraction, inheritance, polymorphism | `pillars` | ✅ done |
-| 3 | [Class relations](relations/README.md): association, aggregation, composition, dependency, realization, UML class diagrams | `relations` | ⏳ next |
+| 3 | [Class relations](relations/README.md): association, aggregation, composition, dependency, realization, UML class diagrams | `relations` | ✅ done  |
 
 ## Conventions
 - **Every topic has the same layout:** `README.md` (start here: the scenario, the lesson list and how to run it), a `docs/` folder with one file per lesson, and the Java code next to them.
