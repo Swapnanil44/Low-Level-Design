@@ -6,6 +6,7 @@ Small LLD problems to apply the theory (start with [oop/](../oop/README.md)). Ea
 |---|---------|------------|--------|
 | 1 | [Design Car](designcar/Problem.md) | Easy | class & object, constructors, object state |
 | 2 | [Design Library Book](librarybook/Problem.md) | Easy | encapsulation, object state, state transitions |
+| 3 | [Design Traffic Light Controller](trafficlight/Problem.md) | Easy | enums, object state, single source of truth |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
