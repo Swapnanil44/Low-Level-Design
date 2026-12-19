@@ -9,6 +9,7 @@ Each topic is built around a small, realistic app (a bank, a ride-booking app, a
 |---|---|
 | [oop/](oop/README.md) | Object-oriented programming in Java: building blocks, the four pillars, class relations |
 | [UML-GUIDE.md](UML-GUIDE.md) | How to read and design UML diagrams, from the basics |
+| [practice/](practice/README.md) | Practice problems: each with a statement, starter code, an explained solution and runnable code |
 
 ## Getting started
 - You need **JDK 17 or newer**.
