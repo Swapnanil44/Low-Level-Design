@@ -18,7 +18,7 @@ Every section has its own file in [`docs/`](docs/). Read them in order: each one
 | 8 | [Rapid-fire interview Q&A](docs/08-interview-qa.md) | Last-minute revision | — |
 
 ### Final file layout
-Every file in this topic starts with `package buildingblocks;`. The **source root** is `oop/`, so the package name is the same as the folder name.
+Every file in this topic starts with `package buildingblocks.code;`. The **source root** is `oop/`, so the package name is the same as the folder path (`buildingblocks/code/` → `buildingblocks.code`).
 ```
 oop/
 └── buildingblocks/
@@ -33,23 +33,24 @@ oop/
     │   ├── 07-putting-it-together.md
     │   └── 08-interview-qa.md
     │
-    ├── BankApp.java          main()                       §7 (use it to test every stage)
-    ├── Customer.java         class, constructor           §2
-    ├── Account.java          evolves: v1 §1 → v2 §2 → v3 §3 → abstract §5
-    ├── Notifier.java         interface                    §4
-    ├── SmsNotifier.java      implements Notifier          §4
-    ├── EmailNotifier.java    implements Notifier          §4
-    ├── SavingsAccount.java   extends Account              §5 (+ InterestBearing in §6)
-    ├── CurrentAccount.java   extends Account              §5
-    ├── InterestBearing.java  interface                    §6
-    ├── FixedDeposit.java     implements InterestBearing   §6
-    └── access/               optional package experiment  §3
+    └── code/
+        ├── BankApp.java          main()                       §7 (use it to test every stage)
+        ├── Customer.java         class, constructor           §2
+        ├── Account.java          evolves: v1 §1 → v2 §2 → v3 §3 → abstract §5
+        ├── Notifier.java         interface                    §4
+        ├── SmsNotifier.java      implements Notifier          §4
+        ├── EmailNotifier.java    implements Notifier          §4
+        ├── SavingsAccount.java   extends Account              §5 (+ InterestBearing in §6)
+        ├── CurrentAccount.java   extends Account              §5
+        ├── InterestBearing.java  interface                    §6
+        ├── FixedDeposit.java     implements InterestBearing   §6
+        └── access/               optional package experiment  §3
 ```
 
 ### Compile & run (from inside `oop/`, not `oop/buildingblocks/`)
 ```bash
-javac -d out buildingblocks/*.java && java -cp out buildingblocks.BankApp
+javac -d out buildingblocks/code/*.java && java -cp out buildingblocks.code.BankApp
 ```
 - `-d out` puts the `.class` files in `oop/out/` instead of next to your sources.
-- `java` needs the **fully qualified** class name, `buildingblocks.BankApp`, because `BankApp` is in a package. It loads it from `out/buildingblocks/BankApp.class`.
-- The code snippets in the lessons leave out the `package buildingblocks;` line to keep them short. Your real files need it.
+- `java` needs the **fully qualified** class name, `buildingblocks.code.BankApp`, because `BankApp` is in a package. It loads it from `out/buildingblocks/code/BankApp.class`.
+- The code snippets in the lessons leave out the `package buildingblocks.code;` line to keep them short. Your real files need it.

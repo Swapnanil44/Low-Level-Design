@@ -99,17 +99,17 @@ a1.getBalance();                 // 4000.0
 > Money note: `double` keeps the examples simple. Real banking code uses `BigDecimal` (or `long` paise), because `0.1 + 0.2 != 0.3` in floating point.
 
 ## Optional experiment: see `default` vs `protected` for yourself
-These two only differ **across packages**, so build this small standalone set in two sub-packages of `buildingblocks`.
+These two only differ **across packages**, so build this small standalone set in two sub-packages of `buildingblocks.code`.
 
 > **Rule: the package name must match the folder path, counted from the source root.**
-> Here the source root is `oop/`. So `oop/buildingblocks/access/bank/Branch.java` must declare `package buildingblocks.access.bank;`, not `package access.bank;` or `package bank;`. VS Code reports a mismatch as *"The declared package ... does not match the expected package ..."*.
-> The same rule is why the JVM can find classes: `buildingblocks.access.bank.Branch` is loaded from `out/buildingblocks/access/bank/Branch.class`.
+> Here the source root is `oop/`. So `oop/buildingblocks/code/access/bank/Branch.java` must declare `package buildingblocks.code.access.bank;`, not `package access.bank;` or `package bank;`. VS Code reports a mismatch as *"The declared package ... does not match the expected package ..."*.
+> The same rule is why the JVM can find classes: `buildingblocks.code.access.bank.Branch` is loaded from `out/buildingblocks/code/access/bank/Branch.class`.
 >
-> Note that `buildingblocks.access.bank` is a **completely separate package** from `buildingblocks`. Java has no "sub-package" access, so the dots only organize folders and give no extra visibility.
+> Note that `buildingblocks.code.access.bank` is a **completely separate package** from `buildingblocks.code`. Java has no "sub-package" access, so the dots only organize folders and give no extra visibility.
 
-`oop/buildingblocks/access/bank/Branch.java`
+`oop/buildingblocks/code/access/bank/Branch.java`
 ```java
-package buildingblocks.access.bank;
+package buildingblocks.code.access.bank;
 
 public class Branch {
     public    String ifsc       = "OOPB0001234"; // everyone
@@ -119,9 +119,9 @@ public class Branch {
 }
 ```
 
-`oop/buildingblocks/access/bank/Auditor.java` (same package, not a subclass)
+`oop/buildingblocks/code/access/bank/Auditor.java` (same package, not a subclass)
 ```java
-package buildingblocks.access.bank;
+package buildingblocks.code.access.bank;
 
 public class Auditor {
     void audit(Branch b) {
@@ -133,11 +133,11 @@ public class Auditor {
 }
 ```
 
-`oop/buildingblocks/access/outside/Visitor.java` (different package, not a subclass)
+`oop/buildingblocks/code/access/outside/Visitor.java` (different package, not a subclass)
 ```java
-package buildingblocks.access.outside;
+package buildingblocks.code.access.outside;
 
-import buildingblocks.access.bank.Branch;
+import buildingblocks.code.access.bank.Branch;
 
 public class Visitor {
     void look(Branch b) {
@@ -149,11 +149,11 @@ public class Visitor {
 }
 ```
 
-`oop/buildingblocks/access/outside/MiniBranch.java` (different package, **is** a subclass)
+`oop/buildingblocks/code/access/outside/MiniBranch.java` (different package, **is** a subclass)
 ```java
-package buildingblocks.access.outside;
+package buildingblocks.code.access.outside;
 
-import buildingblocks.access.bank.Branch;
+import buildingblocks.code.access.bank.Branch;
 
 public class MiniBranch extends Branch {
     void report(Branch other) {
@@ -165,8 +165,8 @@ public class MiniBranch extends Branch {
 }
 ```
 ```bash
-# from inside oop/ (the source root), NOT from oop/buildingblocks/access
-javac -d out buildingblocks/access/bank/*.java buildingblocks/access/outside/*.java   # compiles
+# from inside oop/ (the source root), NOT from oop/buildingblocks/code/access
+javac -d out buildingblocks/code/access/bank/*.java buildingblocks/code/access/outside/*.java   # compiles
 # Uncomment any "ERROR" line, compile again and read the message.
 ```
 > `other.cashLimit` is the classic trap. In another package, a subclass reaches `protected` members **only through its own inheritance** (`this`, or a reference of the subclass type), not through any `Branch` reference.

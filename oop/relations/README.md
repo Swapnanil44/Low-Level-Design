@@ -139,7 +139,7 @@ classDiagram
 ---
 
 ## Final file layout
-Every Java file in this topic starts with `package relations;`. The **source root** is `oop/`, so the package name is the same as the folder name.
+Every Java file in this topic starts with `package relations.code;`. The **source root** is `oop/`, so the package name is the same as the folder path (`relations/code/` → `relations.code`).
 ```
 oop/
 └── relations/
@@ -153,26 +153,27 @@ oop/
     │   ├── 06-putting-it-together.md
     │   └── 07-interview-qa.md
     │
-    ├── FoodApp.java              main()                                 lesson 6 (use it to test every stage)
-    ├── OrderStatus.java          enum                                   lesson 1
-    ├── Customer.java             association (one way)                  lesson 1
-    ├── Restaurant.java           association + aggregation target       lesson 1
-    ├── DeliveryPartner.java      association (two way)                  lesson 1
-    ├── Order.java                evolves: v1 lesson 1 → v2 lesson 3 → final lesson 4
-    ├── CuratedList.java          aggregation                            lesson 2
-    ├── MenuItem.java             immutable value                        lesson 3
-    ├── OrderLine.java            composition (the part)                 lesson 3
-    ├── BillPrinter.java          dependency                             lesson 4
-    ├── Coupon.java               evolves: class lesson 4 → interface lesson 5
-    ├── FlatCoupon.java           realization                            lesson 5
-    └── PercentCoupon.java        realization                            lesson 5
+    └── code/
+        ├── FoodApp.java          main()                            lesson 6 (use it to test every stage)
+        ├── OrderStatus.java      enum                              lesson 1
+        ├── Customer.java         association (one way)             lesson 1
+        ├── Restaurant.java       association + aggregation target  lesson 1
+        ├── DeliveryPartner.java  association (two way)             lesson 1
+        ├── Order.java            evolves: v1 lesson 1 → v2 lesson 3 → final lesson 4
+        ├── CuratedList.java      aggregation                       lesson 2
+        ├── MenuItem.java         immutable value                   lesson 3
+        ├── OrderLine.java        composition (the part)            lesson 3
+        ├── BillPrinter.java      dependency                        lesson 4
+        ├── Coupon.java           evolves: class lesson 4 → interface lesson 5
+        ├── FlatCoupon.java       realization                       lesson 5
+        └── PercentCoupon.java    realization                       lesson 5
 ```
 
 ### Compile & run (from inside `oop/`, not `oop/relations/`)
 ```bash
-javac -d out relations/*.java && java -cp out relations.FoodApp
+javac -d out relations/code/*.java && java -cp out relations.code.FoodApp
 ```
-- The code snippets leave out the `package relations;` line to keep them short. Your real files need it.
+- The code snippets leave out the `package relations.code;` line to keep them short. Your real files need it.
 - Until lesson 6, `FoodApp` can only use the classes you've written so far. Keep it small and grow it with each lesson.
 - Every output shown in these notes comes from compiling and running the code.
 

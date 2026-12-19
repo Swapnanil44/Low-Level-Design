@@ -19,7 +19,7 @@ This topic builds on [Building Blocks](../buildingblocks/README.md). There you l
 | 7 | [Rapid-fire interview Q&A](docs/07-interview-qa.md) | Last-minute revision | — |
 
 ### Final file layout
-Every file in this topic starts with `package pillars;`. The **source root** is `oop/`, so the package name is the same as the folder name.
+Every file in this topic starts with `package pillars.code;`. The **source root** is `oop/`, so the package name is the same as the folder path (`pillars/code/` → `pillars.code`).
 ```
 oop/
 └── pillars/
@@ -33,28 +33,29 @@ oop/
     │   ├── 06-how-the-pillars-connect.md
     │   └── 07-interview-qa.md
     │
-    ├── RideApp.java         main()                          §5 (use it to test every stage)
-    ├── RideStatus.java      enum                            §1
-    ├── Wallet.java          encapsulation                   §1
-    ├── Location.java        immutable class                 §1
-    ├── Ride.java            evolves: v1 §1 → final §4
-    ├── PaymentMethod.java   interface (abstraction)         §2
-    ├── WalletPayment.java   implements PaymentMethod        §2
-    ├── CashPayment.java     implements PaymentMethod        §2
-    ├── CardPayment.java     implements PaymentMethod        §2
-    ├── Vehicle.java         evolves: v1 §3 → final §4
-    ├── Bike.java            extends Vehicle                 §3 → §4
-    ├── Auto.java            extends Vehicle                 §3 → §4
-    ├── Car.java             extends Vehicle                 §3 → §4
-    ├── LuxuryCar.java       extends Car (multilevel)        §3 → §4
-    └── RideHistory.java     composition over inheritance    §3
+    └── code/
+        ├── RideApp.java        main()                        §5 (use it to test every stage)
+        ├── RideStatus.java     enum                          §1
+        ├── Wallet.java         encapsulation                 §1
+        ├── Location.java       immutable class               §1
+        ├── Ride.java           evolves: v1 §1 → final §4
+        ├── PaymentMethod.java  interface (abstraction)       §2
+        ├── WalletPayment.java  implements PaymentMethod      §2
+        ├── CashPayment.java    implements PaymentMethod      §2
+        ├── CardPayment.java    implements PaymentMethod      §2
+        ├── Vehicle.java        evolves: v1 §3 → final §4
+        ├── Bike.java           extends Vehicle               §3 → §4
+        ├── Auto.java           extends Vehicle               §3 → §4
+        ├── Car.java            extends Vehicle               §3 → §4
+        ├── LuxuryCar.java      extends Car (multilevel)      §3 → §4
+        └── RideHistory.java    composition over inheritance  §3
 ```
 
 ### Compile & run (from inside `oop/`, not `oop/pillars/`)
 ```bash
-javac -d out pillars/*.java && java -cp out pillars.RideApp
+javac -d out pillars/code/*.java && java -cp out pillars.code.RideApp
 ```
-- The code snippets in the lessons leave out the `package pillars;` line to keep them short. Your real files need it.
+- The code snippets in the lessons leave out the `package pillars.code;` line to keep them short. Your real files need it.
 - Until [§4](docs/04-polymorphism.md), `RideApp` can only use the classes you've written so far. Keep it small and grow it with each section.
 
 ### The city map used in every example
