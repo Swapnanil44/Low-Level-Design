@@ -64,6 +64,13 @@ public final class Check {
         }
     }
 
+    /** For doubles: passes when actual is within 1e-9 of expected, so equivalent formulas that round differently still pass. */
+    public static void near(double expected, double actual) {
+        if (Double.isNaN(actual) || Math.abs(expected - actual) > 1e-9) {
+            throw new AssertionError("expected " + expected + " but got " + actual);
+        }
+    }
+
     public static void isTrue(boolean condition, String message) {
         if (!condition) {
             throw new AssertionError(message);

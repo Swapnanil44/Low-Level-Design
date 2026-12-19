@@ -9,6 +9,7 @@ Small LLD problems to apply the theory (start with [oop/](../oop/README.md)). Ea
 | 3 | [Design Traffic Light Controller](trafficlight/Problem.md) | Easy | enums, object state, single source of truth |
 | 4 | [Design Plugin Editor](plugineditor/Problem.md) | Easy | interfaces, realization, polymorphism, pipelines |
 | 5 | [Design Bank Account](bankaccount/Problem.md) | Easy | encapsulation, invariants, guard clauses |
+| 6 | [Design a Temperature Sensor](temperaturesensor/Problem.md) | Easy | encapsulation, validation, defensive copies |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
