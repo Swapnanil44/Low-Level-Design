@@ -12,6 +12,7 @@ Small LLD problems to apply the theory (start with [oop/](../oop/README.md)). Ea
 | 6 | [Design a Temperature Sensor](temperaturesensor/Problem.md) | Easy | encapsulation, validation, defensive copies |
 | 7 | [Design a Shape Calculator](shapecalculator/Problem.md) | Medium | abstract classes, polymorphism, shared behaviour on the base class |
 | 8 | [Design Payment Methods](paymentmethods/Problem.md) | Medium | inheritance, abstract classes, polymorphism |
+| 9 | [Design Notification Center](notificationcenter/Problem.md) | Easy | polymorphism, abstract classes, inheritance |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
