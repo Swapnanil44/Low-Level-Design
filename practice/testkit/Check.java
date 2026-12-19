@@ -99,6 +99,17 @@ public final class Check {
         return result;
     }
 
+    /** Fields of the class that are not private: state callers could reach directly. */
+    public static List<Field> nonPrivateFields(Class<?> c) {
+        List<Field> result = new ArrayList<>();
+        for (Field f : c.getDeclaredFields()) {
+            if (!Modifier.isPrivate(f.getModifiers()) && !f.isSynthetic()) {
+                result.add(f);
+            }
+        }
+        return result;
+    }
+
     public static boolean isPrivate(Field f) {
         return Modifier.isPrivate(f.getModifiers());
     }

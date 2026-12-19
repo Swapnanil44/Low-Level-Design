@@ -5,6 +5,7 @@ Small LLD problems to apply the theory (start with [oop/](../oop/README.md)). Ea
 | # | Problem | Difficulty | Topics |
 |---|---------|------------|--------|
 | 1 | [Design Car](designcar/Problem.md) | Easy | class & object, constructors, object state |
+| 2 | [Design Library Book](librarybook/Problem.md) | Easy | encapsulation, object state, state transitions |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
