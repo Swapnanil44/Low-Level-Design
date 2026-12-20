@@ -16,6 +16,7 @@ Small LLD problems to apply the theory (start with [oop/](../oop/README.md)). Ea
 | 10 | [Design Step Tracker](steptracker/Problem.md) | Easy | derived state, single source of truth, boundary conditions |
 | 11 | [Design Order Tracker](ordertracker/Problem.md) | Medium | enums, state machines, single source of truth |
 | 12 | [Design an Input Validator](inputvalidator/Problem.md) | Medium | interfaces, polymorphism, per-instance configuration |
+| 13 | [Design a Shopping Cart](shoppingcart/Problem.md) | Medium | encapsulation, state transitions, guard clauses, derived state |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
