@@ -19,6 +19,7 @@ Small LLD problems to apply the theory (start with [oop/](../oop/README.md)). Ea
 | 13 | [Design a Shopping Cart](shoppingcart/Problem.md) | Medium | encapsulation, state transitions, guard clauses, derived state |
 | 14 | [Design an Event Exporter](eventexporter/Problem.md) | Medium | abstract classes, template method, polymorphism, open/closed |
 | 15 | [Design Subscription Plans](subscriptionplans/Problem.md) | Medium | inheritance, abstract classes, polymorphism, shared behaviour on the base class |
+| 16 | [Design a Discount Calculator](discountcalculator/Problem.md) | Medium | polymorphism, abstract classes, inheritance, shared behaviour on the base class |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
