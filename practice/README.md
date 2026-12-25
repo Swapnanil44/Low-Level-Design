@@ -38,6 +38,7 @@ Practice for [Class relations](../oop/relations/README.md): association, aggrega
 | 5 | [Design Team Directory](teamdirectory/Problem.md) | Medium | aggregation, shared references, independent lifetimes, single source of truth |
 | 6 | [Design Computer Workshop](computerworkshop/Problem.md) | Easy | composition, ownership, parts created by the whole, derived state |
 | 7 | [Design Follow Graph](followgraph/Problem.md) | Medium | association, self-association, two-way links, invariants |
+| 8 | [Design Music Catalog](musiccatalog/Problem.md) | Medium | aggregation, association, shared references, stable ids |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
