@@ -37,6 +37,7 @@ Practice for [Class relations](../oop/relations/README.md): association, aggrega
 | 4 | [Preview a Temporary Alert](temporaryalert/Problem.md) | Easy | dependency, method parameters, temporary locals, stateless classes |
 | 5 | [Design Team Directory](teamdirectory/Problem.md) | Medium | aggregation, shared references, independent lifetimes, single source of truth |
 | 6 | [Design Computer Workshop](computerworkshop/Problem.md) | Easy | composition, ownership, parts created by the whole, derived state |
+| 7 | [Design Follow Graph](followgraph/Problem.md) | Medium | association, self-association, two-way links, invariants |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
