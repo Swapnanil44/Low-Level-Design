@@ -2,6 +2,11 @@
 
 Small LLD problems to apply the theory (start with [oop/](../oop/README.md)). Each one has a statement, starter code, an explained solution, and tests that check your answer.
 
+Problems are grouped below by the theory topic they practise. The folders all sit directly in `practice/`, so this file is the only place the grouping is kept.
+
+## OOP Basics
+Practice for [Building blocks](../oop/buildingblocks/README.md) and [Four pillars](../oop/pillars/README.md): classes and objects, encapsulation, interfaces, abstract classes, inheritance and polymorphism.
+
 | # | Problem | Difficulty | Topics |
 |---|---------|------------|--------|
 | 1 | [Design Car](designcar/Problem.md) | Easy | class & object, constructors, object state |
@@ -32,6 +37,7 @@ Small LLD problems to apply the theory (start with [oop/](../oop/README.md)). Ea
       └── CarTest.java   self-check: the examples, edge cases and the grading criteria
   ```
 - **`practice/` is the source root.** A file in `practice/<problem>/code/` starts with `package <problem>.code;`.
+- **A new problem gets a row under its topic's heading** above. When a problem starts a new topic (for example class relations), add a `## <Topic>` heading with its own table. Folders stay flat in `practice/`; only this file records the topic.
 - Folder names must be valid Java identifiers: lowercase, with no hyphens and no leading digits (`designcar`, not `design-car`).
 - The starter code in `Problem.md` has no `package` line, because that's how the online judge expects it. The files in `code/` need it.
 
