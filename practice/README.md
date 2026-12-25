@@ -26,6 +26,13 @@ Practice for [Building blocks](../oop/buildingblocks/README.md) and [Four pillar
 | 15 | [Design Subscription Plans](subscriptionplans/Problem.md) | Medium | inheritance, abstract classes, polymorphism, shared behaviour on the base class |
 | 16 | [Design a Discount Calculator](discountcalculator/Problem.md) | Medium | polymorphism, abstract classes, inheritance, shared behaviour on the base class |
 
+## Class Relations
+Practice for [Class relations](../oop/relations/README.md): association, aggregation, composition, dependency and realization.
+
+| # | Problem | Difficulty | Topics |
+|---|---------|------------|--------|
+| 1 | [Design Course Registry](courseregistry/Problem.md) | Easy | association, independent lifetimes, object references, single source of truth |
+
 ## Conventions
 - **Every problem is a folder** with the same layout:
   ```
@@ -37,7 +44,7 @@ Practice for [Building blocks](../oop/buildingblocks/README.md) and [Four pillar
       └── CarTest.java   self-check: the examples, edge cases and the grading criteria
   ```
 - **`practice/` is the source root.** A file in `practice/<problem>/code/` starts with `package <problem>.code;`.
-- **A new problem gets a row under its topic's heading** above. When a problem starts a new topic (for example class relations), add a `## <Topic>` heading with its own table. Folders stay flat in `practice/`; only this file records the topic.
+- **A new problem gets a row under its topic's heading** above. When a problem starts a new topic (for example design principles), add a `## <Topic>` heading with its own table. Folders stay flat in `practice/`; only this file records the topic.
 - Folder names must be valid Java identifiers: lowercase, with no hyphens and no leading digits (`designcar`, not `design-car`).
 - The starter code in `Problem.md` has no `package` line, because that's how the online judge expects it. The files in `code/` need it.
 
