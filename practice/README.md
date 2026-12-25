@@ -34,6 +34,7 @@ Practice for [Class relations](../oop/relations/README.md): association, aggrega
 | 1 | [Design Course Registry](courseregistry/Problem.md) | Easy | association, independent lifetimes, object references, single source of truth |
 | 2 | [Design Playlist Library](playlistlibrary/Problem.md) | Easy | aggregation, shared references, independent lifetimes, read-only views |
 | 3 | [Design Slide Deck](slidedeck/Problem.md) | Easy | composition, ownership, keeping state together, positions vs ids |
+| 4 | [Preview a Temporary Alert](temporaryalert/Problem.md) | Easy | dependency, method parameters, temporary locals, stateless classes |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
