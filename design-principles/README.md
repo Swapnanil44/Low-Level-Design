@@ -10,9 +10,10 @@ New to classes and interfaces? Start with [oop/](../oop/README.md) first.
 | 1 | [DRY](dry.md): Don't Repeat Yourself | Keep each business rule in one place | Movie ticket booking |
 | 2 | [KISS](kiss.md): Keep It Simple Stupid | Choose the simplest design that meets the requirements | Tic-Tac-Toe |
 | 3 | [YAGNI](yagni.md): You Aren't Gonna Need It | Build what's required today, not what might be needed later | Task management system |
+| 4 | [Law of Demeter](law-of-demeter.md): Principle of Least Knowledge | Talk only to your immediate collaborators, not to their internals | Movie ticket booking |
 
 ## Conventions
-- **One file per principle**, named after it in lowercase (`dry.md`, `kiss.md`, `yagni.md`).
+- **One file per principle**, named after it in lowercase (`dry.md`, `kiss.md`, `law-of-demeter.md`).
 - **A new principle gets a row** in the table above, and a link in the [root README](../README.md).
 - **The code lives inside the lesson.** There is no `code/` folder here.
 
