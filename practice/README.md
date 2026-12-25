@@ -36,6 +36,7 @@ Practice for [Class relations](../oop/relations/README.md): association, aggrega
 | 3 | [Design Slide Deck](slidedeck/Problem.md) | Easy | composition, ownership, keeping state together, positions vs ids |
 | 4 | [Preview a Temporary Alert](temporaryalert/Problem.md) | Easy | dependency, method parameters, temporary locals, stateless classes |
 | 5 | [Design Team Directory](teamdirectory/Problem.md) | Medium | aggregation, shared references, independent lifetimes, single source of truth |
+| 6 | [Design Computer Workshop](computerworkshop/Problem.md) | Easy | composition, ownership, parts created by the whole, derived state |
 
 ## Conventions
 - **Every problem is a folder** with the same layout:
